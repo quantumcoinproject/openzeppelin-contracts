@@ -45,7 +45,7 @@ contract TransparentUpgradeableProxy is UpgradeableProxy {
      * This is the keccak-256 hash of "eip1967.proxy.admin" subtracted by 1, and is
      * validated in the constructor.
      */
-    bytes32 private constant _ADMIN_SLOT = 0xb53127684a568b3173ae13b9f8a6016e243e63b6e8ee1178d6a717850b5d6103;
+    bytes32 private constant _ADMIN_SLOT = bytes32(0xb53127684a568B3173aE13b9F8a6016e243e63b6e8eE1178D6a717850B5d6103);
 
     /**
      * @dev Modifier used internally that will delegate the call to the implementation unless the sender is the admin.
